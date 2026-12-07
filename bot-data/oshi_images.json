@@ -1,0 +1,2330 @@
+{
+ "specialweek": {
+  "folder": "SpecialWeek",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100101.avif"
+   },
+   {
+    "label": "Commander",
+    "file": "Commander_100103.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1001.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_100102.avif"
+   }
+  ]
+ },
+ "silencesuzuka": {
+  "folder": "SilenceSuzuka",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1002.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_100202.avif"
+   }
+  ]
+ },
+ "tokaiteio": {
+  "folder": "TokaiTeio",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100301.avif"
+   },
+   {
+    "label": "AnimeCollab",
+    "file": "AnimeCollab_100302.avif"
+   },
+   {
+    "label": "Festival",
+    "file": "Festival_100303.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1003.avif"
+   }
+  ]
+ },
+ "maruzensky": {
+  "folder": "Maruzensky",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100401.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_100403.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1004.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_100402.avif"
+   }
+  ]
+ },
+ "fujikiseki": {
+  "folder": "FujiKiseki",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100501.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_100502.avif"
+   },
+   {
+    "label": "Cheerleader",
+    "file": "Cheerleader_100503.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1005.avif"
+   }
+  ]
+ },
+ "oguricap": {
+  "folder": "OguriCap",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100601.avif"
+   },
+   {
+    "label": "AnimeCollab",
+    "file": "AnimeCollab_100603.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_100602.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1006.avif"
+   }
+  ]
+ },
+ "goldship": {
+  "folder": "GoldShip",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1007.avif"
+   },
+   {
+    "label": "ProjectLx27Arc",
+    "file": "ProjectLx27Arc_100703.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_100702.avif"
+   }
+  ]
+ },
+ "vodka": {
+  "folder": "Vodka",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100801.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_100802.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1008.avif"
+   }
+  ]
+ },
+ "daiwascarlet": {
+  "folder": "DaiwaScarlet",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_100901.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_100902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1009.avif"
+   },
+   {
+    "label": "Shuntaisai",
+    "file": "Shuntaisai_100903.avif"
+   }
+  ]
+ },
+ "taikishuttle": {
+  "folder": "TaikiShuttle",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101001.avif"
+   },
+   {
+    "label": "Camping",
+    "file": "Camping_101002.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1010.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_101003.avif"
+   }
+  ]
+ },
+ "grasswonder": {
+  "folder": "GrassWonder",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101101.avif"
+   },
+   {
+    "label": "Fantasy",
+    "file": "Fantasy_101102.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_101103.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1011.avif"
+   }
+  ]
+ },
+ "hishiamazon": {
+  "folder": "HishiAmazon",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1012.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_101202.avif"
+   }
+  ]
+ },
+ "mejiromcqueen": {
+  "folder": "MejiroMcQueen",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101301.avif"
+   },
+   {
+    "label": "AnimeCollab",
+    "file": "AnimeCollab_101302.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1013.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_101303.avif"
+   }
+  ]
+ },
+ "elcondorpasa": {
+  "folder": "ElCondorPasa",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101401.avif"
+   },
+   {
+    "label": "Fantasy",
+    "file": "Fantasy_101402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1014.avif"
+   }
+  ]
+ },
+ "tmoperao": {
+  "folder": "TMOperaO",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101501.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_101502.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1015.avif"
+   }
+  ]
+ },
+ "naritabrian": {
+  "folder": "NaritaBrian",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101601.avif"
+   },
+   {
+    "label": "BLAZE",
+    "file": "BLAZE_101602.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1016.avif"
+   }
+  ]
+ },
+ "symbolirudolf": {
+  "folder": "SymboliRudolf",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101701.avif"
+   },
+   {
+    "label": "Festival",
+    "file": "Festival_101702.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_101703.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1017.avif"
+   }
+  ]
+ },
+ "airgroove": {
+  "folder": "AirGroove",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101801.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_101803.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1018.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_101802.avif"
+   }
+  ]
+ },
+ "agnesdigital": {
+  "folder": "AgnesDigital",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_101901.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_101902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1019.avif"
+   }
+  ]
+ },
+ "seiunsky": {
+  "folder": "SeiunSky",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102001.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_102002.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1020.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_102003.avif"
+   }
+  ]
+ },
+ "tamamocross": {
+  "folder": "TamamoCross",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102101.avif"
+   },
+   {
+    "label": "Festival",
+    "file": "Festival_102102.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1021.avif"
+   }
+  ]
+ },
+ "finemotion": {
+  "folder": "FineMotion",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1022.avif"
+   },
+   {
+    "label": "Tracenken",
+    "file": "Tracenken_102203.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_102202.avif"
+   }
+  ]
+ },
+ "biwahayahide": {
+  "folder": "BiwaHayahide",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102301.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_102302.avif"
+   },
+   {
+    "label": "Mecha",
+    "file": "Mecha_102303.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1023.avif"
+   }
+  ]
+ },
+ "mayanotopgun": {
+  "folder": "MayanoTopGun",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102401.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_102403.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1024.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_102402.avif"
+   }
+  ]
+ },
+ "manhattancafe": {
+  "folder": "ManhattanCafe",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1025.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_102502.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_102503.avif"
+   }
+  ]
+ },
+ "mihonobourbon": {
+  "folder": "MihonoBourbon",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102601.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1026.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_102602.avif"
+   }
+  ]
+ },
+ "mejiroryan": {
+  "folder": "MejiroRyan",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1027.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_102702.avif"
+   }
+  ]
+ },
+ "hishiakebono": {
+  "folder": "HishiAkebono",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102801.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_102802.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1028.avif"
+   }
+  ]
+ },
+ "yukinobijin": {
+  "folder": "YukinoBijin",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_102901.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1029.avif"
+   },
+   {
+    "label": "Shuntaisai",
+    "file": "Shuntaisai_102903.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_102902.avif"
+   }
+  ]
+ },
+ "riceshower": {
+  "folder": "RiceShower",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103001.avif"
+   },
+   {
+    "label": "GreatFoodFestival",
+    "file": "GreatFoodFestival_103003.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_103002.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1030.avif"
+   }
+  ]
+ },
+ "inesfujin": {
+  "folder": "InesFujin",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103101.avif"
+   },
+   {
+    "label": "DesertedIsland",
+    "file": "DesertedIsland_103103.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1031.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_103102.avif"
+   }
+  ]
+ },
+ "agnestachyon": {
+  "folder": "AgnesTachyon",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103201.avif"
+   },
+   {
+    "label": "AltVersion",
+    "file": "AltVersion_103203.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1032.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_103202.avif"
+   }
+  ]
+ },
+ "admirevega": {
+  "folder": "AdmireVega",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103301.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_103302.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1033.avif"
+   }
+  ]
+ },
+ "inarione": {
+  "folder": "InariOne",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103401.avif"
+   },
+   {
+    "label": "Festival",
+    "file": "Festival_103402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1034.avif"
+   }
+  ]
+ },
+ "winningticket": {
+  "folder": "WinningTicket",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1035.avif"
+   },
+   {
+    "label": "Steampunk",
+    "file": "Steampunk_103502.avif"
+   },
+   {
+    "label": "UAF",
+    "file": "UAF_103503.avif"
+   }
+  ]
+ },
+ "airshakur": {
+  "folder": "AirShakur",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103601.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_103602.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1036.avif"
+   }
+  ]
+ },
+ "eishinflash": {
+  "folder": "EishinFlash",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1037.avif"
+   },
+   {
+    "label": "SummerTrip",
+    "file": "SummerTrip_103703.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_103702.avif"
+   }
+  ]
+ },
+ "currenchan": {
+  "folder": "CurrenChan",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103801.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1038.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_103802.avif"
+   }
+  ]
+ },
+ "kawakamiprincess": {
+  "folder": "KawakamiPrincess",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_103901.avif"
+   },
+   {
+    "label": "Festival",
+    "file": "Festival_103902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1039.avif"
+   }
+  ]
+ },
+ "goldcity": {
+  "folder": "GoldCity",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104001.avif"
+   },
+   {
+    "label": "DesertedIsland",
+    "file": "DesertedIsland_104003.avif"
+   },
+   {
+    "label": "Festival",
+    "file": "Festival_104002.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1040.avif"
+   }
+  ]
+ },
+ "sakurabakushino": {
+  "folder": "SakuraBakushinO",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104101.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_104103.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1041.avif"
+   },
+   {
+    "label": "SportsFestival",
+    "file": "SportsFestival_104102.avif"
+   }
+  ]
+ },
+ "seekingthepearl": {
+  "folder": "SeekingthePearl",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104201.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_104202.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1042.avif"
+   }
+  ]
+ },
+ "shinkowindy": {
+  "folder": "ShinkoWindy",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104301.avif"
+   },
+   {
+    "label": "55thAnni",
+    "file": "55thAnni_104302.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1043.avif"
+   }
+  ]
+ },
+ "sweeptosho": {
+  "folder": "SweepTosho",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104401.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1044.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_104402.avif"
+   }
+  ]
+ },
+ "supercreek": {
+  "folder": "SuperCreek",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104501.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_104502.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1045.avif"
+   },
+   {
+    "label": "Warfare",
+    "file": "Warfare_104503.avif"
+   }
+  ]
+ },
+ "smartfalcon": {
+  "folder": "SmartFalcon",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104601.avif"
+   },
+   {
+    "label": "GrandConcert",
+    "file": "GrandConcert_104602.avif"
+   },
+   {
+    "label": "Parade",
+    "file": "Parade_104603.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1046.avif"
+   }
+  ]
+ },
+ "zennorobroy": {
+  "folder": "ZennoRobRoy",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104701.avif"
+   },
+   {
+    "label": "Autumn",
+    "file": "Autumn_104702.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1047.avif"
+   }
+  ]
+ },
+ "tosenjordan": {
+  "folder": "TosenJordan",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104801.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_104803.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1048.avif"
+   },
+   {
+    "label": "SummerTrip",
+    "file": "SummerTrip_104802.avif"
+   }
+  ]
+ },
+ "nakayamafesta": {
+  "folder": "NakayamaFesta",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_104901.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_104902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1049.avif"
+   }
+  ]
+ },
+ "naritataishin": {
+  "folder": "NaritaTaishin",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105001.avif"
+   },
+   {
+    "label": "Mecha",
+    "file": "Mecha_105003.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1050.avif"
+   },
+   {
+    "label": "Steampunk",
+    "file": "Steampunk_105002.avif"
+   }
+  ]
+ },
+ "nishinoflower": {
+  "folder": "NishinoFlower",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105101.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1051.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_105102.avif"
+   }
+  ]
+ },
+ "haruurara": {
+  "folder": "HaruUrara",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105201.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_105202.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1052.avif"
+   }
+  ]
+ },
+ "bamboomemory": {
+  "folder": "BambooMemory",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105301.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1053.avif"
+   },
+   {
+    "label": "SummerTrip",
+    "file": "SummerTrip_105302.avif"
+   }
+  ]
+ },
+ "bikopegasus": {
+  "folder": "BikoPegasus",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105401.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1054.avif"
+   }
+  ]
+ },
+ "marveloussunday": {
+  "folder": "MarvelousSunday",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105501.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_105502.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1055.avif"
+   }
+  ]
+ },
+ "matikanefukukitaru": {
+  "folder": "Matikanefukukitaru",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105601.avif"
+   },
+   {
+    "label": "FullArmor",
+    "file": "FullArmor_105602.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1056.avif"
+   }
+  ]
+ },
+ "mrcb": {
+  "folder": "MrCB",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105701.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_105702.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1057.avif"
+   }
+  ]
+ },
+ "meishodoto": {
+  "folder": "MeishoDoto",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105801.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_105802.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1058.avif"
+   }
+  ]
+ },
+ "mejirodober": {
+  "folder": "MejiroDober",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_105901.avif"
+   },
+   {
+    "label": "Camping",
+    "file": "Camping_105902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1059.avif"
+   }
+  ]
+ },
+ "nicenature": {
+  "folder": "NiceNature",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106001.avif"
+   },
+   {
+    "label": "Cheerleader",
+    "file": "Cheerleader_106002.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_106003.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1060.avif"
+   }
+  ]
+ },
+ "kinghalo": {
+  "folder": "KingHalo",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106101.avif"
+   },
+   {
+    "label": "Cheerleader",
+    "file": "Cheerleader_106102.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1061.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_106103.avif"
+   }
+  ]
+ },
+ "matikanetannhauser": {
+  "folder": "Matikanetannhauser",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1062.avif"
+   },
+   {
+    "label": "SportsFestival",
+    "file": "SportsFestival_106202.avif"
+   }
+  ]
+ },
+ "ikunodictus": {
+  "folder": "IkunoDictus",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106301.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_106302.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1063.avif"
+   }
+  ]
+ },
+ "mejiropalmer": {
+  "folder": "MejiroPalmer",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106401.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_106402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1064.avif"
+   }
+  ]
+ },
+ "daitakuhelios": {
+  "folder": "DaitakuHelios",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106501.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_106502.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1065.avif"
+   }
+  ]
+ },
+ "twinturbo": {
+  "folder": "TwinTurbo",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106601.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1066.avif"
+   }
+  ]
+ },
+ "satonodiamond": {
+  "folder": "SatonoDiamond",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106701.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_106702.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1067.avif"
+   },
+   {
+    "label": "ProjectLx27Arc",
+    "file": "ProjectLx27Arc_106703.avif"
+   }
+  ]
+ },
+ "kitasanblack": {
+  "folder": "KitasanBlack",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106801.avif"
+   },
+   {
+    "label": "AnimeCollab",
+    "file": "AnimeCollab_106803.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_106802.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1068.avif"
+   }
+  ]
+ },
+ "sakurachiyonoo": {
+  "folder": "SakuraChiyonoO",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_106901.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_106902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1069.avif"
+   }
+  ]
+ },
+ "siriussymboli": {
+  "folder": "SiriusSymboli",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107001.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1070.avif"
+   },
+   {
+    "label": "TheTwinkleLegends",
+    "file": "TheTwinkleLegends_107002.avif"
+   }
+  ]
+ },
+ "mejiroardan": {
+  "folder": "MejiroArdan",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107101.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_107102.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1071.avif"
+   }
+  ]
+ },
+ "yaenomuteki": {
+  "folder": "YaenoMuteki",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1072.avif"
+   },
+   {
+    "label": "Warfare",
+    "file": "Warfare_107202.avif"
+   }
+  ]
+ },
+ "tsurumarutsuyoshi": {
+  "folder": "TsurumaruTsuyoshi",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107301.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1073.avif"
+   }
+  ]
+ },
+ "mejirobright": {
+  "folder": "MejiroBright",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107401.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_107402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1074.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_107403.avif"
+   }
+  ]
+ },
+ "daringtact": {
+  "folder": "DaringTact",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1075.avif"
+   }
+  ]
+ },
+ "sakuralaurel": {
+  "folder": "SakuraLaurel",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107601.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_107602.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1076.avif"
+   }
+  ]
+ },
+ "naritatoproad": {
+  "folder": "NaritaTopRoad",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107701.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_107702.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1077.avif"
+   },
+   {
+    "label": "Tracenken",
+    "file": "Tracenken_107703.avif"
+   }
+  ]
+ },
+ "yamaninzephyr": {
+  "folder": "YamaninZephyr",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107801.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1078.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_107802.avif"
+   }
+  ]
+ },
+ "furioso": {
+  "folder": "Furioso",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_107901.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1079.avif"
+   }
+  ]
+ },
+ "transcend": {
+  "folder": "Transcend",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108001.avif"
+   },
+   {
+    "label": "Onsen",
+    "file": "Onsen_108002.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1080.avif"
+   }
+  ]
+ },
+ "espoircity": {
+  "folder": "EspoirCity",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108101.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1081.avif"
+   }
+  ]
+ },
+ "northflight": {
+  "folder": "NorthFlight",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108201.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_108202.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1082.avif"
+   }
+  ]
+ },
+ "symbolikriss": {
+  "folder": "SymboliKrisS",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108301.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_108302.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1083.avif"
+   }
+  ]
+ },
+ "taninogimlet": {
+  "folder": "TaninoGimlet",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108401.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_108402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1084.avif"
+   }
+  ]
+ },
+ "daiichiruby": {
+  "folder": "DaiichiRuby",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108501.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_108502.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1085.avif"
+   }
+  ]
+ },
+ "mejiroramonu": {
+  "folder": "MejiroRamonu",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108601.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1086.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_108602.avif"
+   }
+  ]
+ },
+ "astonmachan": {
+  "folder": "AstonMachan",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1087.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_108702.avif"
+   }
+  ]
+ },
+ "satonocrown": {
+  "folder": "SatonoCrown",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108801.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1088.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_108802.avif"
+   }
+  ]
+ },
+ "chevalgrand": {
+  "folder": "ChevalGrand",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_108901.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1089.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_108902.avif"
+   }
+  ]
+ },
+ "verxina": {
+  "folder": "Verxina",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109001.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1090.avif"
+   }
+  ]
+ },
+ "vivlos": {
+  "folder": "Vivlos",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109101.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1091.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_109102.avif"
+   }
+  ]
+ },
+ "dantsuflame": {
+  "folder": "DantsuFlame",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1092.avif"
+   }
+  ]
+ },
+ "ksmiracle": {
+  "folder": "KSMiracle",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109301.avif"
+   },
+   {
+    "label": "Autumn",
+    "file": "Autumn_109302.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1093.avif"
+   }
+  ]
+ },
+ "junglepocket": {
+  "folder": "JunglePocket",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109401.avif"
+   },
+   {
+    "label": "Cheerleader",
+    "file": "Cheerleader_109402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1094.avif"
+   }
+  ]
+ },
+ "believe": {
+  "folder": "Believe",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1095.avif"
+   }
+  ]
+ },
+ "noreason": {
+  "folder": "NoReason",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109601.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1096.avif"
+   }
+  ]
+ },
+ "stillinlove": {
+  "folder": "StillinLove",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1097.avif"
+   }
+  ]
+ },
+ "copanorickey": {
+  "folder": "CopanoRickey",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109801.avif"
+   },
+   {
+    "label": "Parade",
+    "file": "Parade_109802.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1098.avif"
+   }
+  ]
+ },
+ "hokkotarumae": {
+  "folder": "HokkoTarumae",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_109901.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1099.avif"
+   },
+   {
+    "label": "SummerTrip",
+    "file": "SummerTrip_109902.avif"
+   }
+  ]
+ },
+ "wonderacute": {
+  "folder": "WonderAcute",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110001.avif"
+   },
+   {
+    "label": "Onsen",
+    "file": "Onsen_110002.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1100.avif"
+   }
+  ]
+ },
+ "soundsofearth": {
+  "folder": "SoundsofEarth",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1102.avif"
+   },
+   {
+    "label": "Valentine",
+    "file": "Valentine_110202.avif"
+   }
+  ]
+ },
+ "royceandroyce": {
+  "folder": "RoyceandRoyce",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110301.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1103.avif"
+   }
+  ]
+ },
+ "katsuragiace": {
+  "folder": "KatsuragiAce",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110401.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_110402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1104.avif"
+   }
+  ]
+ },
+ "neouniverse": {
+  "folder": "NeoUniverse",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110501.avif"
+   },
+   {
+    "label": "Autumn",
+    "file": "Autumn_110502.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1105.avif"
+   }
+  ]
+ },
+ "hishimiracle": {
+  "folder": "HishiMiracle",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110601.avif"
+   },
+   {
+    "label": "Autumn",
+    "file": "Autumn_110602.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1106.avif"
+   }
+  ]
+ },
+ "tapdancecity": {
+  "folder": "TapDanceCity",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110701.avif"
+   },
+   {
+    "label": "Ballroom",
+    "file": "Ballroom_110702.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1107.avif"
+   }
+  ]
+ },
+ "duramente": {
+  "folder": "Duramente",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110801.avif"
+   },
+   {
+    "label": "Halloween",
+    "file": "Halloween_110802.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1108.avif"
+   }
+  ]
+ },
+ "rheinkraft": {
+  "folder": "RheinKraft",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_110901.avif"
+   },
+   {
+    "label": "Fairytale",
+    "file": "Fairytale_110902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1109.avif"
+   }
+  ]
+ },
+ "cesario": {
+  "folder": "Cesario",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111001.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1110.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_111002.avif"
+   }
+  ]
+ },
+ "airmessiah": {
+  "folder": "AirMessiah",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111101.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_111102.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1111.avif"
+   }
+  ]
+ },
+ "daringheart": {
+  "folder": "DaringHeart",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111201.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1112.avif"
+   }
+  ]
+ },
+ "fusaichipandora": {
+  "folder": "FusaichiPandora",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111301.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1113.avif"
+   },
+   {
+    "label": "Summer",
+    "file": "Summer_111302.avif"
+   }
+  ]
+ },
+ "buenavista": {
+  "folder": "BuenaVista",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111401.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1114.avif"
+   }
+  ]
+ },
+ "orfevre": {
+  "folder": "Orfevre",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1115.avif"
+   }
+  ]
+ },
+ "gentildonna": {
+  "folder": "Gentildonna",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111601.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1116.avif"
+   },
+   {
+    "label": "Wedding",
+    "file": "Wedding_111602.avif"
+   }
+  ]
+ },
+ "winvariation": {
+  "folder": "WinVariation",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1117.avif"
+   }
+  ]
+ },
+ "admiregroove": {
+  "folder": "AdmireGroove",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111801.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1118.avif"
+   }
+  ]
+ },
+ "dreamjourney": {
+  "folder": "DreamJourney",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_111901.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_111902.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1119.avif"
+   }
+  ]
+ },
+ "calstonelighto": {
+  "folder": "CalstoneLightO",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_112001.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1120.avif"
+   }
+  ]
+ },
+ "durandal": {
+  "folder": "Durandal",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_112101.avif"
+   },
+   {
+    "label": "Christmas",
+    "file": "Christmas_112102.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1121.avif"
+   }
+  ]
+ },
+ "bubblegumfellow": {
+  "folder": "BubbleGumFellow",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_112401.avif"
+   },
+   {
+    "label": "NewYear",
+    "file": "NewYear_112402.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1124.avif"
+   }
+  ]
+ },
+ "fenomeno": {
+  "folder": "Fenomeno",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_112701.avif"
+   },
+   {
+    "label": "55thAnni",
+    "file": "55thAnni_112702.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1127.avif"
+   }
+  ]
+ },
+ "almondeye": {
+  "folder": "AlmondEye",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_112901.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1129.avif"
+   }
+  ]
+ },
+ "luckylilac": {
+  "folder": "LuckyLilac",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113001.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1130.avif"
+   }
+  ]
+ },
+ "granalegria": {
+  "folder": "GranAlegria",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113101.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1131.avif"
+   }
+  ]
+ },
+ "lovesonlyyou": {
+  "folder": "LovesOnlyYou",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113201.avif"
+   },
+   {
+    "label": "BeyondDreams",
+    "file": "BeyondDreams_113202.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1132.avif"
+   }
+  ]
+ },
+ "chronogenesis": {
+  "folder": "ChronoGenesis",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113301.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1133.avif"
+   }
+  ]
+ },
+ "currenbouquetdor": {
+  "folder": "CurrenBouquetdor",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113401.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1134.avif"
+   }
+  ]
+ },
+ "staygold": {
+  "folder": "StayGold",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1135.avif"
+   }
+  ]
+ },
+ "reddesire": {
+  "folder": "RedDesire",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113601.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1136.avif"
+   }
+  ]
+ },
+ "kiseki": {
+  "folder": "Kiseki",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_113701.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1137.avif"
+   }
+  ]
+ },
+ "epiphaneia": {
+  "folder": "Epiphaneia",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_114101.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1141.avif"
+   }
+  ]
+ },
+ "victoirepisa": {
+  "folder": "VictoirePisa",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_114301.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1143.avif"
+   }
+  ]
+ },
+ "rosekingdom": {
+  "folder": "RoseKingdom",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_114401.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1144.avif"
+   }
+  ]
+ },
+ "rulership": {
+  "folder": "Rulership",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_114501.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1145.avif"
+   }
+  ]
+ },
+ "phalaenopsis": {
+  "folder": "Phalaenopsis",
+  "idles": [
+   {
+    "label": "Original",
+    "file": "Original_114901.avif"
+   },
+   {
+    "label": "Profile",
+    "file": "Profile_1149.avif"
+   }
+  ]
+ }
+}

@@ -1,0 +1,818 @@
+{
+ "special week": {
+  "name": "Special Week",
+  "main": "#EE6DCB",
+  "sub": "#FFDEF9",
+  "source": "gametora"
+ },
+ "silence suzuka": {
+  "name": "Silence Suzuka",
+  "main": "#29BD70",
+  "sub": "#FFCE48",
+  "source": "gametora"
+ },
+ "tokai teio": {
+  "name": "Tokai Teio",
+  "main": "#3376D2",
+  "sub": "#FF99D0",
+  "source": "gametora"
+ },
+ "maruzensky": {
+  "name": "Maruzensky",
+  "main": "#EA504A",
+  "sub": "#FFCD00",
+  "source": "gametora"
+ },
+ "fuji kiseki": {
+  "name": "Fuji Kiseki",
+  "main": "#444745",
+  "sub": "#33B839",
+  "source": "gametora"
+ },
+ "oguri cap": {
+  "name": "Oguri Cap",
+  "main": "#3A7AD2",
+  "sub": "#ECE7E7",
+  "source": "gametora"
+ },
+ "gold ship": {
+  "name": "Gold Ship",
+  "main": "#DA3C57",
+  "sub": "#E9DA36",
+  "source": "gametora"
+ },
+ "vodka": {
+  "name": "Vodka",
+  "main": "#D4C200",
+  "sub": "#3DD1D7",
+  "source": "gametora"
+ },
+ "daiwa scarlet": {
+  "name": "Daiwa Scarlet",
+  "main": "#4F64D8",
+  "sub": "#E73472",
+  "source": "gametora"
+ },
+ "taiki shuttle": {
+  "name": "Taiki Shuttle",
+  "main": "#73C032",
+  "sub": "#FFAC42",
+  "source": "gametora"
+ },
+ "grass wonder": {
+  "name": "Grass Wonder",
+  "main": "#3A34AC",
+  "sub": "#E3493F",
+  "source": "gametora"
+ },
+ "hishi amazon": {
+  "name": "Hishi Amazon",
+  "main": "#2185D0",
+  "sub": "#E6453A",
+  "source": "gametora"
+ },
+ "mejiro mcqueen": {
+  "name": "Mejiro McQueen",
+  "main": "#00B5BE",
+  "sub": "#DFC8E7",
+  "source": "gametora"
+ },
+ "el condor pasa": {
+  "name": "El Condor Pasa",
+  "main": "#DD4E31",
+  "sub": "#EFDB28",
+  "source": "gametora"
+ },
+ "tm opera o": {
+  "name": "TM Opera O",
+  "main": "#F271C4",
+  "sub": "#FBE415",
+  "source": "gametora"
+ },
+ "narita brian": {
+  "name": "Narita Brian",
+  "main": "#75358C",
+  "sub": "#D638A3",
+  "source": "gametora"
+ },
+ "symboli rudolf": {
+  "name": "Symboli Rudolf",
+  "main": "#1C7763",
+  "sub": "#C6314B",
+  "source": "gametora"
+ },
+ "air groove": {
+  "name": "Air Groove",
+  "main": "#0092CB",
+  "sub": "#FAE053",
+  "source": "gametora"
+ },
+ "agnes digital": {
+  "name": "Agnes Digital",
+  "main": "#F37F96",
+  "sub": "#F9F189",
+  "source": "gametora"
+ },
+ "seiun sky": {
+  "name": "Seiun Sky",
+  "main": "#65D283",
+  "sub": "#F4DA40",
+  "source": "gametora"
+ },
+ "tamamo cross": {
+  "name": "Tamamo Cross",
+  "main": "#3290D6",
+  "sub": "#C6DAE7",
+  "source": "gametora"
+ },
+ "fine motion": {
+  "name": "Fine Motion",
+  "main": "#20A95C",
+  "sub": "#EE5340",
+  "source": "gametora"
+ },
+ "biwa hayahide": {
+  "name": "Biwa Hayahide",
+  "main": "#B03D81",
+  "sub": "#E776B6",
+  "source": "gametora"
+ },
+ "mayano top gun": {
+  "name": "Mayano Top Gun",
+  "main": "#F57D38",
+  "sub": "#FFC845",
+  "source": "gametora"
+ },
+ "manhattan cafe": {
+  "name": "Manhattan Cafe",
+  "main": "#494541",
+  "sub": "#E8DD4C",
+  "source": "gametora"
+ },
+ "mihono bourbon": {
+  "name": "Mihono Bourbon",
+  "main": "#EE60A1",
+  "sub": "#F0ED41",
+  "source": "gametora"
+ },
+ "mejiro ryan": {
+  "name": "Mejiro Ryan",
+  "main": "#14BAAE",
+  "sub": "#7C4D3A",
+  "source": "gametora"
+ },
+ "hishi akebono": {
+  "name": "Hishi Akebono",
+  "main": "#208BCD",
+  "sub": "#FA6F8B",
+  "source": "gametora"
+ },
+ "yukino bijin": {
+  "name": "Yukino Bijin",
+  "main": "#AF7E51",
+  "sub": "#C8D8EB",
+  "source": "gametora"
+ },
+ "rice shower": {
+  "name": "Rice Shower",
+  "main": "#384A86",
+  "sub": "#CA3E6D",
+  "source": "gametora"
+ },
+ "ines fujin": {
+  "name": "Ines Fujin",
+  "main": "#F078C5",
+  "sub": "#54AE1B",
+  "source": "gametora"
+ },
+ "agnes tachyon": {
+  "name": "Agnes Tachyon",
+  "main": "#35B2B6",
+  "sub": "#E2E868",
+  "source": "gametora"
+ },
+ "admire vega": {
+  "name": "Admire Vega",
+  "main": "#3865A1",
+  "sub": "#78D5E1",
+  "source": "gametora"
+ },
+ "inari one": {
+  "name": "Inari One",
+  "main": "#AE419E",
+  "sub": "#EC86D0",
+  "source": "gametora"
+ },
+ "winning ticket": {
+  "name": "Winning Ticket",
+  "main": "#DD3D5B",
+  "sub": "#EDE233",
+  "source": "gametora"
+ },
+ "air shakur": {
+  "name": "Air Shakur",
+  "main": "#2459B4",
+  "sub": "#E1E000",
+  "source": "gametora"
+ },
+ "eishin flash": {
+  "name": "Eishin Flash",
+  "main": "#3D3B3A",
+  "sub": "#E33067",
+  "source": "gametora"
+ },
+ "curren chan": {
+  "name": "Curren Chan",
+  "main": "#F86669",
+  "sub": "#47423E",
+  "source": "gametora"
+ },
+ "kawakami princess": {
+  "name": "Kawakami Princess",
+  "main": "#E146A7",
+  "sub": "#00C7B1",
+  "source": "gametora"
+ },
+ "gold city": {
+  "name": "Gold City",
+  "main": "#245099",
+  "sub": "#E63C5C",
+  "source": "gametora"
+ },
+ "sakura bakushin o": {
+  "name": "Sakura Bakushin O",
+  "main": "#EE6FAB",
+  "sub": "#F2D4D7",
+  "source": "gametora"
+ },
+ "seeking the pearl": {
+  "name": "Seeking the Pearl",
+  "main": "#B02D40",
+  "sub": "#1690D4",
+  "source": "gametora"
+ },
+ "shinko windy": {
+  "name": "Shinko Windy",
+  "main": "#63666A",
+  "sub": "#6F2678",
+  "source": "gametora"
+ },
+ "sweep tosho": {
+  "name": "Sweep Tosho",
+  "main": "#926DDA",
+  "sub": "#BC204B",
+  "source": "gametora"
+ },
+ "super creek": {
+  "name": "Super Creek",
+  "main": "#5693DA",
+  "sub": "#C8C9C7",
+  "source": "gametora"
+ },
+ "smart falcon": {
+  "name": "Smart Falcon",
+  "main": "#F8587B",
+  "sub": "#403A35",
+  "source": "gametora"
+ },
+ "zenno rob roy": {
+  "name": "Zenno Rob Roy",
+  "main": "#5F9B26",
+  "sub": "#F3EA5D",
+  "source": "gametora"
+ },
+ "tosen jordan": {
+  "name": "Tosen Jordan",
+  "main": "#25B8AE",
+  "sub": "#1C57B9",
+  "source": "gametora"
+ },
+ "nakayama festa": {
+  "name": "Nakayama Festa",
+  "main": "#C0453F",
+  "sub": "#236192",
+  "source": "gametora"
+ },
+ "narita taishin": {
+  "name": "Narita Taishin",
+  "main": "#E575CE",
+  "sub": "#F3DD6D",
+  "source": "gametora"
+ },
+ "nishino flower": {
+  "name": "Nishino Flower",
+  "main": "#E26ECB",
+  "sub": "#F6EB61",
+  "source": "gametora"
+ },
+ "haru urara": {
+  "name": "Haru Urara",
+  "main": "#FA7395",
+  "sub": "#EDE04B",
+  "source": "gametora"
+ },
+ "bamboo memory": {
+  "name": "Bamboo Memory",
+  "main": "#366965",
+  "sub": "#2D2926",
+  "source": "gametora"
+ },
+ "biko pegasus": {
+  "name": "Biko Pegasus",
+  "main": "#E7396F",
+  "sub": "#D162B8",
+  "source": "gametora"
+ },
+ "marvelous sunday": {
+  "name": "Marvelous Sunday",
+  "main": "#CA46B0",
+  "sub": "#B52542",
+  "source": "gametora"
+ },
+ "matikanefukukitaru": {
+  "name": "Matikanefukukitaru",
+  "main": "#3D89E9",
+  "sub": "#F8A717",
+  "source": "gametora"
+ },
+ "mr. c.b.": {
+  "name": "Mr. C.B.",
+  "main": "#6FC346",
+  "sub": "#FBE122",
+  "source": "gametora"
+ },
+ "meisho doto": {
+  "name": "Meisho Doto",
+  "main": "#46449B",
+  "sub": "#D64388",
+  "source": "gametora"
+ },
+ "mejiro dober": {
+  "name": "Mejiro Dober",
+  "main": "#19B49E",
+  "sub": "#6F3B42",
+  "source": "gametora"
+ },
+ "nice nature": {
+  "name": "Nice Nature",
+  "main": "#28A959",
+  "sub": "#B82720",
+  "source": "gametora"
+ },
+ "king halo": {
+  "name": "King Halo",
+  "main": "#0E9451",
+  "sub": "#1C57A5",
+  "source": "gametora"
+ },
+ "matikanetannhauser": {
+  "name": "Matikanetannhauser",
+  "main": "#0f8dce",
+  "sub": "#ee5b56",
+  "source": "gametora"
+ },
+ "ikuno dictus": {
+  "name": "Ikuno Dictus",
+  "main": "#49b73f",
+  "sub": "#c6d1d5",
+  "source": "gametora"
+ },
+ "mejiro palmer": {
+  "name": "Mejiro Palmer",
+  "main": "#27c79c",
+  "sub": "#865432",
+  "source": "gametora"
+ },
+ "daitaku helios": {
+  "name": "Daitaku Helios",
+  "main": "#5b64d5",
+  "sub": "#fbe247",
+  "source": "gametora"
+ },
+ "twin turbo": {
+  "name": "Twin Turbo",
+  "main": "#1985d2",
+  "sub": "#27b784",
+  "source": "gametora"
+ },
+ "satono diamond": {
+  "name": "Satono Diamond",
+  "main": "#94bf01",
+  "sub": "#f9eb39",
+  "source": "gametora"
+ },
+ "kitasan black": {
+  "name": "Kitasan Black",
+  "main": "#5a6065",
+  "sub": "#fc6d31",
+  "source": "gametora"
+ },
+ "sakura chiyono o": {
+  "name": "Sakura Chiyono O",
+  "main": "#f9879d",
+  "sub": "#f7dde2",
+  "source": "gametora"
+ },
+ "sirius symboli": {
+  "name": "Sirius Symboli",
+  "main": "#248379",
+  "sub": "#e3628c",
+  "source": "gametora"
+ },
+ "mejiro ardan": {
+  "name": "Mejiro Ardan",
+  "main": "#28baa5",
+  "sub": "#bfe4eb",
+  "source": "gametora"
+ },
+ "yaeno muteki": {
+  "name": "Yaeno Muteki",
+  "main": "#da483a",
+  "sub": "#ffda93",
+  "source": "gametora"
+ },
+ "tsurumaru tsuyoshi": {
+  "name": "Tsurumaru Tsuyoshi",
+  "main": "#8F4DAC",
+  "sub": "#F5CD47",
+  "source": "gametora"
+ },
+ "mejiro bright": {
+  "name": "Mejiro Bright",
+  "main": "#45C5C1",
+  "sub": "#9F5F54",
+  "source": "gametora"
+ },
+ "daring tact": {
+  "name": "Daring Tact",
+  "main": "#79c6db",
+  "sub": "#6c5953",
+  "source": "gametora"
+ },
+ "sakura laurel": {
+  "name": "Sakura Laurel",
+  "main": "#f0638a",
+  "sub": "#fecdc9",
+  "source": "gametora"
+ },
+ "narita top road": {
+  "name": "Narita Top Road",
+  "main": "#ea5bc0",
+  "sub": "#8f3d7d",
+  "source": "gametora"
+ },
+ "yamanin zephyr": {
+  "name": "Yamanin Zephyr",
+  "main": "#5192C1",
+  "sub": "#AE4544",
+  "source": "gametora"
+ },
+ "furioso": {
+  "name": "Furioso",
+  "main": "#3f54bf",
+  "sub": "#dd3543",
+  "source": "gametora"
+ },
+ "transcend": {
+  "name": "Transcend",
+  "main": "#13a9b0",
+  "sub": "#f8475f",
+  "source": "gametora"
+ },
+ "espoir city": {
+  "name": "Espoir City",
+  "main": "#d93842",
+  "sub": "#293aab",
+  "source": "gametora"
+ },
+ "north flight": {
+  "name": "North Flight",
+  "main": "#ca3b61",
+  "sub": "#32b5d6",
+  "source": "gametora"
+ },
+ "symboli kris s": {
+  "name": "Symboli Kris S",
+  "main": "#12762f",
+  "sub": "#292d45",
+  "source": "gametora"
+ },
+ "tanino gimlet": {
+  "name": "Tanino Gimlet",
+  "main": "#dab610",
+  "sub": "#173061",
+  "source": "gametora"
+ },
+ "daiichi ruby": {
+  "name": "Daiichi Ruby",
+  "main": "#d2445d",
+  "sub": "#6946a9",
+  "source": "gametora"
+ },
+ "mejiro ramonu": {
+  "name": "Mejiro Ramonu",
+  "main": "#4bb6af",
+  "sub": "#3c5161",
+  "source": "gametora"
+ },
+ "aston machan": {
+  "name": "Aston Machan",
+  "main": "#CF4436",
+  "sub": "#E1DCCB",
+  "source": "gametora"
+ },
+ "satono crown": {
+  "name": "Satono Crown",
+  "main": "#21713A",
+  "sub": "#F3F19D",
+  "source": "gametora"
+ },
+ "cheval grand": {
+  "name": "Cheval Grand",
+  "main": "#64C3C1",
+  "sub": "#1E3872",
+  "source": "gametora"
+ },
+ "verxina": {
+  "name": "Verxina",
+  "main": "#4747cc",
+  "sub": "#84c6e7",
+  "source": "gametora"
+ },
+ "vivlos": {
+  "name": "Vivlos",
+  "main": "#404fb1",
+  "sub": "#84d4e3",
+  "source": "gametora"
+ },
+ "dantsu flame": {
+  "name": "Dantsu Flame",
+  "main": "#e97d97",
+  "sub": "#119d76",
+  "source": "gametora"
+ },
+ "k.s.miracle": {
+  "name": "K.S.Miracle",
+  "main": "#85aae1",
+  "sub": "#ebd64a",
+  "source": "gametora"
+ },
+ "jungle pocket": {
+  "name": "Jungle Pocket",
+  "main": "#6ac43c",
+  "sub": "#e6d734",
+  "source": "gametora"
+ },
+ "believe": {
+  "name": "Believe",
+  "main": "#4baece",
+  "sub": "#c63663",
+  "source": "gametora"
+ },
+ "no reason": {
+  "name": "No Reason",
+  "main": "#cb243e",
+  "sub": "#9ad2f5",
+  "source": "gametora"
+ },
+ "still in love": {
+  "name": "Still in Love",
+  "main": "#d83a43",
+  "sub": "#6fbbf1",
+  "source": "gametora"
+ },
+ "copano rickey": {
+  "name": "Copano Rickey",
+  "main": "#eeb42a",
+  "sub": "#d93c49",
+  "source": "gametora"
+ },
+ "hokko tarumae": {
+  "name": "Hokko Tarumae",
+  "main": "#d94149",
+  "sub": "#cddee0",
+  "source": "gametora"
+ },
+ "wonder acute": {
+  "name": "Wonder Acute",
+  "main": "#d85081",
+  "sub": "#d8d2d9",
+  "source": "gametora"
+ },
+ "sounds of earth": {
+  "name": "Sounds of Earth",
+  "main": "#ca4640",
+  "sub": "#305991",
+  "source": "gametora"
+ },
+ "royce and royce": {
+  "name": "Royce and Royce",
+  "main": "#e69a22",
+  "sub": "#cc382e",
+  "source": "gametora"
+ },
+ "katsuragi ace": {
+  "name": "Katsuragi Ace",
+  "main": "#7db0e0",
+  "sub": "#f77696",
+  "source": "gametora"
+ },
+ "neo universe": {
+  "name": "Neo Universe",
+  "main": "#5abae6",
+  "sub": "#f8db55",
+  "source": "gametora"
+ },
+ "hishi miracle": {
+  "name": "Hishi Miracle",
+  "main": "#4a71b2",
+  "sub": "#bdd1e9",
+  "source": "gametora"
+ },
+ "tap dance city": {
+  "name": "Tap Dance City",
+  "main": "#d44853",
+  "sub": "#4840ad",
+  "source": "gametora"
+ },
+ "duramente": {
+  "name": "Duramente",
+  "main": "#bf3344",
+  "sub": "#4e4e4e",
+  "source": "gametora"
+ },
+ "rhein kraft": {
+  "name": "Rhein Kraft",
+  "main": "#f15b75",
+  "sub": "#2c9679",
+  "source": "gametora"
+ },
+ "cesario": {
+  "name": "Cesario",
+  "main": "#948eab",
+  "sub": "#0a3874",
+  "source": "gametora"
+ },
+ "air messiah": {
+  "name": "Air Messiah",
+  "main": "#2c2f9d",
+  "sub": "#fffd8c",
+  "source": "gametora"
+ },
+ "daring heart": {
+  "name": "Daring Heart",
+  "main": "#d0ba00",
+  "sub": "#38312b",
+  "source": "gametora"
+ },
+ "fusaichi pandora": {
+  "name": "Fusaichi Pandora",
+  "main": "#fd637f",
+  "sub": "#fbd872",
+  "source": "gametora"
+ },
+ "buena vista": {
+  "name": "Buena Vista",
+  "main": "#c0af3b",
+  "sub": "#583d3e",
+  "source": "gametora"
+ },
+ "orfevre": {
+  "name": "Orfevre",
+  "main": "#be4134",
+  "sub": "#ecd898",
+  "source": "gametora"
+ },
+ "gentildonna": {
+  "name": "Gentildonna",
+  "main": "#cf2f2b",
+  "sub": "#533c3d",
+  "source": "gametora"
+ },
+ "win variation": {
+  "name": "Win Variation",
+  "main": "#c1213c",
+  "sub": "#bad7f4",
+  "source": "gametora"
+ },
+ "admire groove": {
+  "name": "Admire Groove",
+  "main": "#344d99",
+  "sub": "#5cbac8",
+  "source": "gametora"
+ },
+ "dream journey": {
+  "name": "Dream Journey",
+  "main": "#332d1f",
+  "sub": "#e6e08a",
+  "source": "gametora"
+ },
+ "calstone light o": {
+  "name": "Calstone Light O",
+  "main": "#131b4c",
+  "sub": "#f7eb49",
+  "source": "gametora"
+ },
+ "durandal": {
+  "name": "Durandal",
+  "main": "#efa605",
+  "sub": "#d22630",
+  "source": "gametora"
+ },
+ "bubble gum fellow": {
+  "name": "Bubble Gum Fellow",
+  "main": "#e5bd00",
+  "sub": "#0047bb",
+  "source": "gametora"
+ },
+ "fenomeno": {
+  "name": "Fenomeno",
+  "main": "#574a74",
+  "sub": "#f4db4e",
+  "source": "gametora"
+ },
+ "almond eye": {
+  "name": "Almond Eye",
+  "main": "#69a9e9",
+  "sub": "#cc3300",
+  "source": "gametora"
+ },
+ "lucky lilac": {
+  "name": "Lucky Lilac",
+  "main": "#454152",
+  "sub": "#907594",
+  "source": "gametora"
+ },
+ "gran alegria": {
+  "name": "Gran Alegria",
+  "main": "#53565a",
+  "sub": "#ef4d60",
+  "source": "gametora"
+ },
+ "loves only you": {
+  "name": "Loves Only You",
+  "main": "#424840",
+  "sub": "#268745",
+  "source": "gametora"
+ },
+ "chrono genesis": {
+  "name": "Chrono Genesis",
+  "main": "#464647",
+  "sub": "#50a19f",
+  "source": "gametora"
+ },
+ "curren bouquetd'or": {
+  "name": "Curren Bouquetd'or",
+  "main": "#8e8180",
+  "sub": "#473d3c",
+  "source": "gametora"
+ },
+ "stay gold": {
+  "name": "Stay Gold",
+  "main": "#bfb33e",
+  "sub": "#49699c",
+  "source": "gametora"
+ },
+ "red desire": {
+  "name": "Red Desire",
+  "main": "#cb3a43",
+  "sub": "#802f2d",
+  "source": "gametora"
+ },
+ "kiseki": {
+  "name": "Kiseki",
+  "main": "#2c9c46",
+  "sub": "#c8dbe9",
+  "source": "gametora"
+ },
+ "epiphaneia": {
+  "name": "Epiphaneia",
+  "main": "#17af87",
+  "sub": "#d0dee8",
+  "source": "gametora"
+ },
+ "victoire pisa": {
+  "name": "Victoire Pisa",
+  "main": "#4146b8",
+  "sub": "#f1eb9d",
+  "source": "gametora"
+ },
+ "rose kingdom": {
+  "name": "Rose Kingdom",
+  "main": "#cb363d",
+  "sub": "#52606b",
+  "source": "gametora"
+ },
+ "rulership": {
+  "name": "Rulership",
+  "main": "#beab08",
+  "sub": "#3a4c5c",
+  "source": "gametora"
+ },
+ "phalaenopsis": {
+  "name": "Phalaenopsis",
+  "main": "#5ba4d9",
+  "sub": "#ae4555",
+  "source": "gametora"
+ }
+}

@@ -1,0 +1,1226 @@
+{
+ "special week": {
+  "name": "Special Week",
+  "charId": 1001,
+  "urlName": "special-week",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1001.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1001.png",
+  "folder": "SpecialWeek"
+ },
+ "silence suzuka": {
+  "name": "Silence Suzuka",
+  "charId": 1002,
+  "urlName": "silence-suzuka",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1002.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1002.png",
+  "folder": "SilenceSuzuka"
+ },
+ "tokai teio": {
+  "name": "Tokai Teio",
+  "charId": 1003,
+  "urlName": "tokai-teio",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1003.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1003.png",
+  "folder": "TokaiTeio"
+ },
+ "maruzensky": {
+  "name": "Maruzensky",
+  "charId": 1004,
+  "urlName": "maruzensky",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1004.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1004.png",
+  "folder": "Maruzensky"
+ },
+ "fuji kiseki": {
+  "name": "Fuji Kiseki",
+  "charId": 1005,
+  "urlName": "fuji-kiseki",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1005.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1005.png",
+  "folder": "FujiKiseki"
+ },
+ "oguri cap": {
+  "name": "Oguri Cap",
+  "charId": 1006,
+  "urlName": "oguri-cap",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1006.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1006.png",
+  "folder": "OguriCap"
+ },
+ "gold ship": {
+  "name": "Gold Ship",
+  "charId": 1007,
+  "urlName": "gold-ship",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1007.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1007.png",
+  "folder": "GoldShip"
+ },
+ "vodka": {
+  "name": "Vodka",
+  "charId": 1008,
+  "urlName": "vodka",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1008.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1008.png",
+  "folder": "Vodka"
+ },
+ "daiwa scarlet": {
+  "name": "Daiwa Scarlet",
+  "charId": 1009,
+  "urlName": "daiwa-scarlet",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1009.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1009.png",
+  "folder": "DaiwaScarlet"
+ },
+ "taiki shuttle": {
+  "name": "Taiki Shuttle",
+  "charId": 1010,
+  "urlName": "taiki-shuttle",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1010.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1010.png",
+  "folder": "TaikiShuttle"
+ },
+ "grass wonder": {
+  "name": "Grass Wonder",
+  "charId": 1011,
+  "urlName": "grass-wonder",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1011.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1011.png",
+  "folder": "GrassWonder"
+ },
+ "hishi amazon": {
+  "name": "Hishi Amazon",
+  "charId": 1012,
+  "urlName": "hishi-amazon",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1012.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1012.png",
+  "folder": "HishiAmazon"
+ },
+ "mejiro mcqueen": {
+  "name": "Mejiro McQueen",
+  "charId": 1013,
+  "urlName": "mejiro-mcqueen",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1013.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1013.png",
+  "folder": "MejiroMcQueen"
+ },
+ "el condor pasa": {
+  "name": "El Condor Pasa",
+  "charId": 1014,
+  "urlName": "el-condor-pasa",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1014.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1014.png",
+  "folder": "ElCondorPasa"
+ },
+ "tm opera o": {
+  "name": "TM Opera O",
+  "charId": 1015,
+  "urlName": "tm-opera-o",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1015.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1015.png",
+  "folder": "TMOperaO"
+ },
+ "narita brian": {
+  "name": "Narita Brian",
+  "charId": 1016,
+  "urlName": "narita-brian",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1016.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1016.png",
+  "folder": "NaritaBrian"
+ },
+ "symboli rudolf": {
+  "name": "Symboli Rudolf",
+  "charId": 1017,
+  "urlName": "symboli-rudolf",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1017.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1017.png",
+  "folder": "SymboliRudolf"
+ },
+ "air groove": {
+  "name": "Air Groove",
+  "charId": 1018,
+  "urlName": "air-groove",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1018.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1018.png",
+  "folder": "AirGroove"
+ },
+ "agnes digital": {
+  "name": "Agnes Digital",
+  "charId": 1019,
+  "urlName": "agnes-digital",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1019.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1019.png",
+  "folder": "AgnesDigital"
+ },
+ "seiun sky": {
+  "name": "Seiun Sky",
+  "charId": 1020,
+  "urlName": "seiun-sky",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1020.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1020.png",
+  "folder": "SeiunSky"
+ },
+ "tamamo cross": {
+  "name": "Tamamo Cross",
+  "charId": 1021,
+  "urlName": "tamamo-cross",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1021.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1021.png",
+  "folder": "TamamoCross"
+ },
+ "fine motion": {
+  "name": "Fine Motion",
+  "charId": 1022,
+  "urlName": "fine-motion",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1022.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1022.png",
+  "folder": "FineMotion"
+ },
+ "biwa hayahide": {
+  "name": "Biwa Hayahide",
+  "charId": 1023,
+  "urlName": "biwa-hayahide",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1023.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1023.png",
+  "folder": "BiwaHayahide"
+ },
+ "mayano top gun": {
+  "name": "Mayano Top Gun",
+  "charId": 1024,
+  "urlName": "mayano-top-gun",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1024.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1024.png",
+  "folder": "MayanoTopGun"
+ },
+ "manhattan cafe": {
+  "name": "Manhattan Cafe",
+  "charId": 1025,
+  "urlName": "manhattan-cafe",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1025.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1025.png",
+  "folder": "ManhattanCafe"
+ },
+ "mihono bourbon": {
+  "name": "Mihono Bourbon",
+  "charId": 1026,
+  "urlName": "mihono-bourbon",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1026.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1026.png",
+  "folder": "MihonoBourbon"
+ },
+ "mejiro ryan": {
+  "name": "Mejiro Ryan",
+  "charId": 1027,
+  "urlName": "mejiro-ryan",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1027.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1027.png",
+  "folder": "MejiroRyan"
+ },
+ "hishi akebono": {
+  "name": "Hishi Akebono",
+  "charId": 1028,
+  "urlName": "hishi-akebono",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1028.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1028.png",
+  "folder": "HishiAkebono"
+ },
+ "yukino bijin": {
+  "name": "Yukino Bijin",
+  "charId": 1029,
+  "urlName": "yukino-bijin",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1029.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1029.png",
+  "folder": "YukinoBijin"
+ },
+ "rice shower": {
+  "name": "Rice Shower",
+  "charId": 1030,
+  "urlName": "rice-shower",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1030.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1030.png",
+  "folder": "RiceShower"
+ },
+ "ines fujin": {
+  "name": "Ines Fujin",
+  "charId": 1031,
+  "urlName": "ines-fujin",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1031.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1031.png",
+  "folder": "InesFujin"
+ },
+ "agnes tachyon": {
+  "name": "Agnes Tachyon",
+  "charId": 1032,
+  "urlName": "agnes-tachyon",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1032.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1032.png",
+  "folder": "AgnesTachyon"
+ },
+ "admire vega": {
+  "name": "Admire Vega",
+  "charId": 1033,
+  "urlName": "admire-vega",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1033.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1033.png",
+  "folder": "AdmireVega"
+ },
+ "inari one": {
+  "name": "Inari One",
+  "charId": 1034,
+  "urlName": "inari-one",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1034.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1034.png",
+  "folder": "InariOne"
+ },
+ "winning ticket": {
+  "name": "Winning Ticket",
+  "charId": 1035,
+  "urlName": "winning-ticket",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1035.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1035.png",
+  "folder": "WinningTicket"
+ },
+ "air shakur": {
+  "name": "Air Shakur",
+  "charId": 1036,
+  "urlName": "air-shakur",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1036.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1036.png",
+  "folder": "AirShakur"
+ },
+ "eishin flash": {
+  "name": "Eishin Flash",
+  "charId": 1037,
+  "urlName": "eishin-flash",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1037.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1037.png",
+  "folder": "EishinFlash"
+ },
+ "curren chan": {
+  "name": "Curren Chan",
+  "charId": 1038,
+  "urlName": "curren-chan",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1038.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1038.png",
+  "folder": "CurrenChan"
+ },
+ "kawakami princess": {
+  "name": "Kawakami Princess",
+  "charId": 1039,
+  "urlName": "kawakami-princess",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1039.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1039.png",
+  "folder": "KawakamiPrincess"
+ },
+ "gold city": {
+  "name": "Gold City",
+  "charId": 1040,
+  "urlName": "gold-city",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1040.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1040.png",
+  "folder": "GoldCity"
+ },
+ "sakura bakushin o": {
+  "name": "Sakura Bakushin O",
+  "charId": 1041,
+  "urlName": "sakura-bakushin-o",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1041.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1041.png",
+  "folder": "SakuraBakushinO"
+ },
+ "seeking the pearl": {
+  "name": "Seeking the Pearl",
+  "charId": 1042,
+  "urlName": "seeking-the-pearl",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1042.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1042.png",
+  "folder": "SeekingthePearl"
+ },
+ "shinko windy": {
+  "name": "Shinko Windy",
+  "charId": 1043,
+  "urlName": "shinko-windy",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1043.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1043.png",
+  "folder": "ShinkoWindy"
+ },
+ "sweep tosho": {
+  "name": "Sweep Tosho",
+  "charId": 1044,
+  "urlName": "sweep-tosho",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1044.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1044.png",
+  "folder": "SweepTosho"
+ },
+ "super creek": {
+  "name": "Super Creek",
+  "charId": 1045,
+  "urlName": "super-creek",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1045.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1045.png",
+  "folder": "SuperCreek"
+ },
+ "smart falcon": {
+  "name": "Smart Falcon",
+  "charId": 1046,
+  "urlName": "smart-falcon",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1046.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1046.png",
+  "folder": "SmartFalcon"
+ },
+ "zenno rob roy": {
+  "name": "Zenno Rob Roy",
+  "charId": 1047,
+  "urlName": "zenno-rob-roy",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1047.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1047.png",
+  "folder": "ZennoRobRoy"
+ },
+ "tosen jordan": {
+  "name": "Tosen Jordan",
+  "charId": 1048,
+  "urlName": "tosen-jordan",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1048.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1048.png",
+  "folder": "TosenJordan"
+ },
+ "nakayama festa": {
+  "name": "Nakayama Festa",
+  "charId": 1049,
+  "urlName": "nakayama-festa",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1049.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1049.png",
+  "folder": "NakayamaFesta"
+ },
+ "narita taishin": {
+  "name": "Narita Taishin",
+  "charId": 1050,
+  "urlName": "narita-taishin",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1050.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1050.png",
+  "folder": "NaritaTaishin"
+ },
+ "nishino flower": {
+  "name": "Nishino Flower",
+  "charId": 1051,
+  "urlName": "nishino-flower",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1051.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1051.png",
+  "folder": "NishinoFlower"
+ },
+ "haru urara": {
+  "name": "Haru Urara",
+  "charId": 1052,
+  "urlName": "haru-urara",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1052.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1052.png",
+  "folder": "HaruUrara"
+ },
+ "bamboo memory": {
+  "name": "Bamboo Memory",
+  "charId": 1053,
+  "urlName": "bamboo-memory",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1053.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1053.png",
+  "folder": "BambooMemory"
+ },
+ "biko pegasus": {
+  "name": "Biko Pegasus",
+  "charId": 1054,
+  "urlName": "biko-pegasus",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1054.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1054.png",
+  "folder": "BikoPegasus"
+ },
+ "marvelous sunday": {
+  "name": "Marvelous Sunday",
+  "charId": 1055,
+  "urlName": "marvelous-sunday",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1055.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1055.png",
+  "folder": "MarvelousSunday"
+ },
+ "matikanefukukitaru": {
+  "name": "Matikanefukukitaru",
+  "charId": 1056,
+  "urlName": "matikanefukukitaru",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1056.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1056.png",
+  "folder": "Matikanefukukitaru"
+ },
+ "mr. c.b.": {
+  "name": "Mr. C.B.",
+  "charId": 1057,
+  "urlName": "mr-cb",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1057.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1057.png",
+  "folder": "MrCB"
+ },
+ "meisho doto": {
+  "name": "Meisho Doto",
+  "charId": 1058,
+  "urlName": "meisho-doto",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1058.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1058.png",
+  "folder": "MeishoDoto"
+ },
+ "mejiro dober": {
+  "name": "Mejiro Dober",
+  "charId": 1059,
+  "urlName": "mejiro-dober",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1059.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1059.png",
+  "folder": "MejiroDober"
+ },
+ "nice nature": {
+  "name": "Nice Nature",
+  "charId": 1060,
+  "urlName": "nice-nature",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1060.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1060.png",
+  "folder": "NiceNature"
+ },
+ "king halo": {
+  "name": "King Halo",
+  "charId": 1061,
+  "urlName": "king-halo",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1061.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1061.png",
+  "folder": "KingHalo"
+ },
+ "matikanetannhauser": {
+  "name": "Matikanetannhauser",
+  "charId": 1062,
+  "urlName": "matikanetannhauser",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1062.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1062.png",
+  "folder": "Matikanetannhauser"
+ },
+ "ikuno dictus": {
+  "name": "Ikuno Dictus",
+  "charId": 1063,
+  "urlName": "ikuno-dictus",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1063.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1063.png",
+  "folder": "IkunoDictus"
+ },
+ "mejiro palmer": {
+  "name": "Mejiro Palmer",
+  "charId": 1064,
+  "urlName": "mejiro-palmer",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1064.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1064.png",
+  "folder": "MejiroPalmer"
+ },
+ "daitaku helios": {
+  "name": "Daitaku Helios",
+  "charId": 1065,
+  "urlName": "daitaku-helios",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1065.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1065.png",
+  "folder": "DaitakuHelios"
+ },
+ "twin turbo": {
+  "name": "Twin Turbo",
+  "charId": 1066,
+  "urlName": "twin-turbo",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1066.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1066.png",
+  "folder": "TwinTurbo"
+ },
+ "satono diamond": {
+  "name": "Satono Diamond",
+  "charId": 1067,
+  "urlName": "satono-diamond",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1067.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1067.png",
+  "folder": "SatonoDiamond"
+ },
+ "kitasan black": {
+  "name": "Kitasan Black",
+  "charId": 1068,
+  "urlName": "kitasan-black",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1068.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1068.png",
+  "folder": "KitasanBlack"
+ },
+ "sakura chiyono o": {
+  "name": "Sakura Chiyono O",
+  "charId": 1069,
+  "urlName": "sakura-chiyono-o",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1069.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1069.png",
+  "folder": "SakuraChiyonoO"
+ },
+ "sirius symboli": {
+  "name": "Sirius Symboli",
+  "charId": 1070,
+  "urlName": "sirius-symboli",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1070.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1070.png",
+  "folder": "SiriusSymboli"
+ },
+ "mejiro ardan": {
+  "name": "Mejiro Ardan",
+  "charId": 1071,
+  "urlName": "mejiro-ardan",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1071.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1071.png",
+  "folder": "MejiroArdan"
+ },
+ "yaeno muteki": {
+  "name": "Yaeno Muteki",
+  "charId": 1072,
+  "urlName": "yaeno-muteki",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1072.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1072.png",
+  "folder": "YaenoMuteki"
+ },
+ "tsurumaru tsuyoshi": {
+  "name": "Tsurumaru Tsuyoshi",
+  "charId": 1073,
+  "urlName": "tsurumaru-tsuyoshi",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1073.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1073.png",
+  "folder": "TsurumaruTsuyoshi"
+ },
+ "mejiro bright": {
+  "name": "Mejiro Bright",
+  "charId": 1074,
+  "urlName": "mejiro-bright",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1074.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1074.png",
+  "folder": "MejiroBright"
+ },
+ "daring tact": {
+  "name": "Daring Tact",
+  "charId": 1075,
+  "urlName": "daring-tact",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1075.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1075.png",
+  "folder": "DaringTact"
+ },
+ "sakura laurel": {
+  "name": "Sakura Laurel",
+  "charId": 1076,
+  "urlName": "sakura-laurel",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1076.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1076.png",
+  "folder": "SakuraLaurel"
+ },
+ "narita top road": {
+  "name": "Narita Top Road",
+  "charId": 1077,
+  "urlName": "narita-top-road",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1077.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1077.png",
+  "folder": "NaritaTopRoad"
+ },
+ "yamanin zephyr": {
+  "name": "Yamanin Zephyr",
+  "charId": 1078,
+  "urlName": "yamanin-zephyr",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1078.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1078.png",
+  "folder": "YamaninZephyr"
+ },
+ "furioso": {
+  "name": "Furioso",
+  "charId": 1079,
+  "urlName": "furioso",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1079.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1079.png",
+  "folder": "Furioso"
+ },
+ "transcend": {
+  "name": "Transcend",
+  "charId": 1080,
+  "urlName": "transcend",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1080.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1080.png",
+  "folder": "Transcend"
+ },
+ "espoir city": {
+  "name": "Espoir City",
+  "charId": 1081,
+  "urlName": "espoir-city",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1081.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1081.png",
+  "folder": "EspoirCity"
+ },
+ "north flight": {
+  "name": "North Flight",
+  "charId": 1082,
+  "urlName": "north-flight",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1082.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1082.png",
+  "folder": "NorthFlight"
+ },
+ "symboli kris s": {
+  "name": "Symboli Kris S",
+  "charId": 1083,
+  "urlName": "symboli-kris-s",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1083.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1083.png",
+  "folder": "SymboliKrisS"
+ },
+ "tanino gimlet": {
+  "name": "Tanino Gimlet",
+  "charId": 1084,
+  "urlName": "tanino-gimlet",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1084.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1084.png",
+  "folder": "TaninoGimlet"
+ },
+ "daiichi ruby": {
+  "name": "Daiichi Ruby",
+  "charId": 1085,
+  "urlName": "daiichi-ruby",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1085.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1085.png",
+  "folder": "DaiichiRuby"
+ },
+ "mejiro ramonu": {
+  "name": "Mejiro Ramonu",
+  "charId": 1086,
+  "urlName": "mejiro-ramonu",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1086.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1086.png",
+  "folder": "MejiroRamonu"
+ },
+ "aston machan": {
+  "name": "Aston Machan",
+  "charId": 1087,
+  "urlName": "aston-machan",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1087.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1087.png",
+  "folder": "AstonMachan"
+ },
+ "satono crown": {
+  "name": "Satono Crown",
+  "charId": 1088,
+  "urlName": "satono-crown",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1088.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1088.png",
+  "folder": "SatonoCrown"
+ },
+ "cheval grand": {
+  "name": "Cheval Grand",
+  "charId": 1089,
+  "urlName": "cheval-grand",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1089.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1089.png",
+  "folder": "ChevalGrand"
+ },
+ "verxina": {
+  "name": "Verxina",
+  "charId": 1090,
+  "urlName": "verxina",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1090.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1090.png",
+  "folder": "Verxina"
+ },
+ "vivlos": {
+  "name": "Vivlos",
+  "charId": 1091,
+  "urlName": "vivlos",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1091.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1091.png",
+  "folder": "Vivlos"
+ },
+ "dantsu flame": {
+  "name": "Dantsu Flame",
+  "charId": 1092,
+  "urlName": "dantsu-flame",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1092.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1092.png",
+  "folder": "DantsuFlame"
+ },
+ "k.s.miracle": {
+  "name": "K.S.Miracle",
+  "charId": 1093,
+  "urlName": "ksmiracle",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1093.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1093.png",
+  "folder": "KSMiracle"
+ },
+ "jungle pocket": {
+  "name": "Jungle Pocket",
+  "charId": 1094,
+  "urlName": "jungle-pocket",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1094.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1094.png",
+  "folder": "JunglePocket"
+ },
+ "believe": {
+  "name": "Believe",
+  "charId": 1095,
+  "urlName": "believe",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1095.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1095.png",
+  "folder": "Believe"
+ },
+ "no reason": {
+  "name": "No Reason",
+  "charId": 1096,
+  "urlName": "no-reason",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1096.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1096.png",
+  "folder": "NoReason"
+ },
+ "still in love": {
+  "name": "Still in Love",
+  "charId": 1097,
+  "urlName": "still-in-love",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1097.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1097.png",
+  "folder": "StillinLove"
+ },
+ "copano rickey": {
+  "name": "Copano Rickey",
+  "charId": 1098,
+  "urlName": "copano-rickey",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1098.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1098.png",
+  "folder": "CopanoRickey"
+ },
+ "hokko tarumae": {
+  "name": "Hokko Tarumae",
+  "charId": 1099,
+  "urlName": "hokko-tarumae",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1099.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1099.png",
+  "folder": "HokkoTarumae"
+ },
+ "wonder acute": {
+  "name": "Wonder Acute",
+  "charId": 1100,
+  "urlName": "wonder-acute",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1100.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1100.png",
+  "folder": "WonderAcute"
+ },
+ "sounds of earth": {
+  "name": "Sounds of Earth",
+  "charId": 1102,
+  "urlName": "sounds-of-earth",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1102.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1102.png",
+  "folder": "SoundsofEarth"
+ },
+ "royce and royce": {
+  "name": "Royce and Royce",
+  "charId": 1103,
+  "urlName": "royce-and-royce",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1103.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1103.png",
+  "folder": "RoyceandRoyce"
+ },
+ "katsuragi ace": {
+  "name": "Katsuragi Ace",
+  "charId": 1104,
+  "urlName": "katsuragi-ace",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1104.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1104.png",
+  "folder": "KatsuragiAce"
+ },
+ "neo universe": {
+  "name": "Neo Universe",
+  "charId": 1105,
+  "urlName": "neo-universe",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1105.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1105.png",
+  "folder": "NeoUniverse"
+ },
+ "hishi miracle": {
+  "name": "Hishi Miracle",
+  "charId": 1106,
+  "urlName": "hishi-miracle",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1106.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1106.png",
+  "folder": "HishiMiracle"
+ },
+ "tap dance city": {
+  "name": "Tap Dance City",
+  "charId": 1107,
+  "urlName": "tap-dance-city",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1107.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1107.png",
+  "folder": "TapDanceCity"
+ },
+ "duramente": {
+  "name": "Duramente",
+  "charId": 1108,
+  "urlName": "duramente",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1108.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1108.png",
+  "folder": "Duramente"
+ },
+ "rhein kraft": {
+  "name": "Rhein Kraft",
+  "charId": 1109,
+  "urlName": "rhein-kraft",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1109.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1109.png",
+  "folder": "RheinKraft"
+ },
+ "cesario": {
+  "name": "Cesario",
+  "charId": 1110,
+  "urlName": "cesario",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1110.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1110.png",
+  "folder": "Cesario"
+ },
+ "air messiah": {
+  "name": "Air Messiah",
+  "charId": 1111,
+  "urlName": "air-messiah",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1111.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1111.png",
+  "folder": "AirMessiah"
+ },
+ "daring heart": {
+  "name": "Daring Heart",
+  "charId": 1112,
+  "urlName": "daring-heart",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1112.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1112.png",
+  "folder": "DaringHeart"
+ },
+ "fusaichi pandora": {
+  "name": "Fusaichi Pandora",
+  "charId": 1113,
+  "urlName": "fusaichi-pandora",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1113.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1113.png",
+  "folder": "FusaichiPandora"
+ },
+ "buena vista": {
+  "name": "Buena Vista",
+  "charId": 1114,
+  "urlName": "buena-vista",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1114.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1114.png",
+  "folder": "BuenaVista"
+ },
+ "orfevre": {
+  "name": "Orfevre",
+  "charId": 1115,
+  "urlName": "orfevre",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1115.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1115.png",
+  "folder": "Orfevre"
+ },
+ "gentildonna": {
+  "name": "Gentildonna",
+  "charId": 1116,
+  "urlName": "gentildonna",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1116.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1116.png",
+  "folder": "Gentildonna"
+ },
+ "win variation": {
+  "name": "Win Variation",
+  "charId": 1117,
+  "urlName": "win-variation",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1117.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1117.png",
+  "folder": "WinVariation"
+ },
+ "admire groove": {
+  "name": "Admire Groove",
+  "charId": 1118,
+  "urlName": "admire-groove",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1118.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1118.png",
+  "folder": "AdmireGroove"
+ },
+ "dream journey": {
+  "name": "Dream Journey",
+  "charId": 1119,
+  "urlName": "dream-journey",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1119.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1119.png",
+  "folder": "DreamJourney"
+ },
+ "calstone light o": {
+  "name": "Calstone Light O",
+  "charId": 1120,
+  "urlName": "calstone-light-o",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1120.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1120.png",
+  "folder": "CalstoneLightO"
+ },
+ "durandal": {
+  "name": "Durandal",
+  "charId": 1121,
+  "urlName": "durandal",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1121.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1121.png",
+  "folder": "Durandal"
+ },
+ "bubble gum fellow": {
+  "name": "Bubble Gum Fellow",
+  "charId": 1124,
+  "urlName": "bubble-gum-fellow",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1124.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1124.png",
+  "folder": "BubbleGumFellow"
+ },
+ "fenomeno": {
+  "name": "Fenomeno",
+  "charId": 1127,
+  "urlName": "fenomeno",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1127.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1127.png",
+  "folder": "Fenomeno"
+ },
+ "almond eye": {
+  "name": "Almond Eye",
+  "charId": 1129,
+  "urlName": "almond-eye",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1129.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1129.png",
+  "folder": "AlmondEye"
+ },
+ "lucky lilac": {
+  "name": "Lucky Lilac",
+  "charId": 1130,
+  "urlName": "lucky-lilac",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1130.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1130.png",
+  "folder": "LuckyLilac"
+ },
+ "gran alegria": {
+  "name": "Gran Alegria",
+  "charId": 1131,
+  "urlName": "gran-alegria",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1131.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1131.png",
+  "folder": "GranAlegria"
+ },
+ "loves only you": {
+  "name": "Loves Only You",
+  "charId": 1132,
+  "urlName": "loves-only-you",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1132.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1132.png",
+  "folder": "LovesOnlyYou"
+ },
+ "chrono genesis": {
+  "name": "Chrono Genesis",
+  "charId": 1133,
+  "urlName": "chrono-genesis",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1133.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1133.png",
+  "folder": "ChronoGenesis"
+ },
+ "curren bouquetd'or": {
+  "name": "Curren Bouquetd'or",
+  "charId": 1134,
+  "urlName": "curren-bouquetdor",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1134.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1134.png",
+  "folder": "CurrenBouquetdor"
+ },
+ "stay gold": {
+  "name": "Stay Gold",
+  "charId": 1135,
+  "urlName": "stay-gold",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1135.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1135.png",
+  "folder": "StayGold"
+ },
+ "red desire": {
+  "name": "Red Desire",
+  "charId": 1136,
+  "urlName": "red-desire",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1136.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1136.png",
+  "folder": "RedDesire"
+ },
+ "kiseki": {
+  "name": "Kiseki",
+  "charId": 1137,
+  "urlName": "kiseki",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1137.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1137.png",
+  "folder": "Kiseki"
+ },
+ "epiphaneia": {
+  "name": "Epiphaneia",
+  "charId": 1141,
+  "urlName": "epiphaneia",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1141.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1141.png",
+  "folder": "Epiphaneia"
+ },
+ "victoire pisa": {
+  "name": "Victoire Pisa",
+  "charId": 1143,
+  "urlName": "victoire-pisa",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1143.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1143.png",
+  "folder": "VictoirePisa"
+ },
+ "rose kingdom": {
+  "name": "Rose Kingdom",
+  "charId": 1144,
+  "urlName": "rose-kingdom",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1144.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1144.png",
+  "folder": "RoseKingdom"
+ },
+ "rulership": {
+  "name": "Rulership",
+  "charId": 1145,
+  "urlName": "rulership",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1145.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1145.png",
+  "folder": "Rulership"
+ },
+ "phalaenopsis": {
+  "name": "Phalaenopsis",
+  "charId": 1149,
+  "urlName": "phalaenopsis",
+  "icon": "https://gametora.com/images/umamusume/characters/icons/chr_icon_1149.png",
+  "inOurList": true,
+  "file": "images/chr_icon_1149.png",
+  "folder": "Phalaenopsis"
+ }
+}
