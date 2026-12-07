@@ -14,6 +14,13 @@
  * changed since the last run, only those leftovers are tried again; otherwise the full list is checked against the files in the repo
  * (on disk, without asking GameTora for anything that is already here).
  *
+ * It also writes bot-data/ for the Discord bot, which downloads these files when it starts (so new Umas need no manual file edits):
+ *   oshi_images.json    { charKey: { folder, idles: [{ label, file }] } }   from the "3D Idles" folders in this repo
+ *   uma_icons.json      { "special week": { name, charId, urlName, icon, inOurList, file, folder } }
+ *   uma_colors.json     { "special week": { name, main, sub, source } }
+ *   oshi_stats.json     { cardId: [speed, stamina, power, guts, wit] }   (5-star base stats)
+ *   oshi_aptitudes.json { cardId: { turf, dirt, sprint, mile, medium, long, front, pace, late, end } }
+ *
  * Settings (environment): MAX_DOWNLOADS (per run, default 300; the rest follows in the next run), DRY_RUN=1 (only report, write nothing).
  */
 const fs = require('fs');
@@ -75,6 +82,54 @@ function plan(chars, cards, supports) {
   return out;
 }
 
+const charKey = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, ''); // the same key the bot uses
+
+/** Writes bot-data/*.json. Only rewrites a file when its content changed, so quiet runs make no commit. */
+function writeBotData(chars, cards) {
+  const playable = chars.filter((c) => cards.some((x) => x.char_id === c.char_id));
+  const folders = fs.readdirSync(ROOT, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('.')).map((d) => d.name);
+  const folderOf = (c) => folders.find((f) => f.toLowerCase() === folderName(c.name_en).toLowerCase());
+  const images = {};
+  const icons = {};
+  const colors = {};
+  for (const c of playable) {
+    const folder = folderOf(c);
+    const idleDir = folder && path.join(ROOT, folder, '3D Idles');
+    if (idleDir && fs.existsSync(idleDir)) {
+      const idles = fs
+        .readdirSync(idleDir)
+        .filter((f) => /_\d+\.avif$/.test(f))
+        .map((file) => ({ label: file.replace(/_\d+\.avif$/, ''), file }))
+        .sort((a, b) => (a.label === 'Original' ? -1 : b.label === 'Original' ? 1 : a.label.localeCompare(b.label)));
+      if (idles.length) images[charKey(c.name_en)] = { folder, idles };
+    }
+    const k = c.name_en.toLowerCase();
+    icons[k] = { name: c.name_en, charId: c.char_id, urlName: c.url_name, icon: `${SITE}/images/umamusume/characters/icons/chr_icon_${c.char_id}.png`, inOurList: true, file: `images/chr_icon_${c.char_id}.png`, folder: folder ?? null };
+    if (c.color_main && c.color_sub) colors[k] = { name: c.name_en, main: `#${c.color_main}`, sub: `#${c.color_sub}`, source: 'gametora' };
+  }
+  const stats = {};
+  const apt = {};
+  for (const c of cards) {
+    if (Array.isArray(c.five_star_stats)) stats[c.card_id] = c.five_star_stats;
+    if (Array.isArray(c.aptitude) && c.aptitude.length >= 10) {
+      const [turf, dirt, sprint, mile, medium, long, front, pace, late, end] = c.aptitude;
+      apt[c.card_id] = { turf, dirt, sprint, mile, medium, long, front, pace, late, end };
+    }
+  }
+  const out = { 'oshi_images.json': images, 'uma_icons.json': icons, 'uma_colors.json': colors, 'oshi_stats.json': stats, 'oshi_aptitudes.json': apt };
+  const changed = [];
+  for (const [name, value] of Object.entries(out)) {
+    const file = path.join(ROOT, 'bot-data', name);
+    const text = `${JSON.stringify(value, null, 1)}\n`;
+    if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === text) continue;
+    changed.push(name);
+    if (DRY) continue;
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, text);
+  }
+  return changed;
+}
+
 /** Already in the repo? An idle counts under any outfit name, as long as the card id matches. */
 function present(item) {
   const full = path.join(ROOT, item.file);
@@ -90,14 +145,14 @@ function present(item) {
   const manifest = await getJson(`${SITE}/data/manifests/umamusume.json`);
   const versions = { characters: manifest.characters, cards: manifest['character-cards'], supports: manifest['support-cards'] };
   const changed = JSON.stringify(versions) !== JSON.stringify(state.versions);
+  const [chars, cards, supports] = await Promise.all([
+    getJson(`${SITE}/data/umamusume/characters.${versions.characters}.json`),
+    getJson(`${SITE}/data/umamusume/character-cards.${versions.cards}.json`),
+    getJson(`${SITE}/data/umamusume/support-cards.${versions.supports}.json`),
+  ]);
 
   let todo;
   if (changed) {
-    const [chars, cards, supports] = await Promise.all([
-      getJson(`${SITE}/data/umamusume/characters.${versions.characters}.json`),
-      getJson(`${SITE}/data/umamusume/character-cards.${versions.cards}.json`),
-      getJson(`${SITE}/data/umamusume/support-cards.${versions.supports}.json`),
-    ]);
     todo = plan(chars, cards, supports).filter((x) => !present(x));
     console.log(`GameTora data changed: ${todo.length} file(s) missing in the repo.`);
   } else {
@@ -128,7 +183,8 @@ function present(item) {
     await sleep(250); // gentle on GameTora
   }
 
-  const lines = [`## Asset sync${DRY ? ' (dry run)' : ''}`, '', `Downloaded: **${got.length}** · Not available yet: **${Object.keys(missing).length}**`, ''];
+  const dataChanged = writeBotData(chars, cards); // after the downloads, so new idles are listed
+  const lines = [`## Asset sync${DRY ? ' (dry run)' : ''}`, '', `Downloaded: **${got.length}** · Not available yet: **${Object.keys(missing).length}**`, `Bot data updated: ${dataChanged.length ? dataChanged.join(', ') : 'no changes'}`, ''];
   if (got.length) lines.push('### Added', ...got.map((x) => `- ${x.what} → \`${x.file}\``), '');
   if (Object.keys(missing).length) lines.push('### Still missing', ...Object.entries(missing).slice(0, 200).map(([f, m]) => `- ${m.what} → \`${f}\`${m.error ? ` (${m.error})` : DRY ? '' : ' (next run)'}`), '');
   const report = lines.join('\n');
